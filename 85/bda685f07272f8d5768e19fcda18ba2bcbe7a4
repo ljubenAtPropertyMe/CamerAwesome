@@ -1,0 +1,25 @@
+android/src/main/kotlin/com/apparence/camerawesome/cameraX/CameraXState.kt
+  s_ecf2da5f70e2b3::t_16ed43e355ef97 14,201,208,211,232,236,254,275-283,294-295,306-307,338,341,344-346,449-452,480
+android/src/main/kotlin/com/apparence/camerawesome/cameraX/ImageAnalysisBuilder.kt
+  s_ecf2da5f70e2b3::t_864098bf517702 5,7,65-66,71-77
+android/src/main/kotlin/com/apparence/camerawesome/cameraX/PhysicalLens.kt
+  s_ecf2da5f70e2b3::t_b8c8325e937958 25-41
+android/src/test/java/com/apparence/camerawesome/cameraX/CameraDeviceIdTest.kt
+  s_ecf2da5f70e2b3::t_6f9532dc77f480 1-32
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "85bda685f07272f8d5768e19fcda18ba2bcbe7a4",
+  "prompts": {},
+  "sessions": {
+    "s_ecf2da5f70e2b3": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5474f61c-29d3-45a1-bc33-f6c1ac368602",
+        "model": "unknown"
+      },
+      "human_author": "Ljuben Vassilev <ljubenvassilev@propertyme.com>"
+    }
+  }
+}
