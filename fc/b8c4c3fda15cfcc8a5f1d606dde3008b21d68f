@@ -1,0 +1,23 @@
+android/src/main/kotlin/com/apparence/camerawesome/cameraX/PhysicalLens.kt
+  s_b580cdcf98c601::t_a5b7b2e177cf61 1-24
+android/src/test/java/com/apparence/camerawesome/cameraX/PhysicalLensTest.kt
+  s_b580cdcf98c601::t_9f77053a9810d1 1-41
+android/src/main/kotlin/com/apparence/camerawesome/cameraX/CameraXState.kt
+  s_b580cdcf98c601::t_25f3c3b2b9e0a6 322-324,326,330,345-347,350,356-357,359,364-370,372
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "fcb8c4c3fda15cfcc8a5f1d606dde3008b21d68f",
+  "prompts": {},
+  "sessions": {
+    "s_b580cdcf98c601": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "125c9dba-ed70-4558-8acd-a60435811b46",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Ljuben Vassilev <ljubenvassilev@propertyme.com>"
+    }
+  }
+}
